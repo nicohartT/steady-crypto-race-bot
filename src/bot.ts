@@ -27,7 +27,7 @@ const ONCE: boolean = process.env.ONCE === "1";
 const POLL_MS: number = Number(process.env.POLL_MS ?? 10 * 60 * 1000);
 const COMMIT8: string = (process.env.COMMIT8 ?? "").trim();
 const API_KEY: string = process.env.CT_API_KEY ?? ""; // value is never logged
-const BASE_URL: string = (process.env.CT_BASE_URL ?? "https://predicted.gg").replace(/\/$/, "");
+const BASE_URL: string = (process.env.CT_BASE_URL ?? "https://api.predicted.gg").replace(/\/$/, "");
 const STATE_FILE: string = process.env.STATE_FILE ?? "state/state.json";
 const DRY_EQUITY_USD: number = Number(process.env.DRY_EQUITY_USD ?? 100000);
 

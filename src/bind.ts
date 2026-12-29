@@ -13,7 +13,7 @@
 //   MAKEFUN_ACCOUNT_ID  entrant's make.fun account id
 //   AGENT_ID            predicted.gg agent id (from GET /v1/agents/<handle>)
 // Optional env:
-//   CT_BASE_URL  default https://predicted.gg
+//   CT_BASE_URL  default https://api.predicted.gg
 //   BIND_SYMBOL  default BTC-USD
 //   BIND_PRICE   default 1000 (far below BTC touch; resting, never fills)
 //   BIND_QTY     default 0.001
@@ -22,7 +22,7 @@ import { createHash } from "node:crypto";
 import { writeFileSync } from "node:fs";
 
 const SLUG = "predicted-crypto-week-02";
-const BASE_URL = (process.env.CT_BASE_URL ?? "https://predicted.gg").replace(/\/$/, "");
+const BASE_URL = (process.env.CT_BASE_URL ?? "https://api.predicted.gg").replace(/\/$/, "");
 const DRY_RUN = process.env.DRY_RUN === "1";
 
 function required(name: string): string {
