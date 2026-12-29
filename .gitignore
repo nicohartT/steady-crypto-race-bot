@@ -1,0 +1,7 @@
+.env
+*.key
+*keypair*.json
+node_modules/
+output/
+state/
+*.log
